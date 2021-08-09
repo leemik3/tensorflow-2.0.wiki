@@ -3,4 +3,4 @@
 - 알고리즘 튜닝을 위한 성능 최적화
 - 앙상블을 이용
 - 하드웨어(GPU)를 이용
-- 하이퍼파라미터를 이용
+- [하이퍼파라미터를 이용](https://github.com/leemik3/tensorflow-2.0/wiki/%ED%95%98%EC%9D%B4%ED%8D%BC%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%B5%9C%EC%A0%81%ED%99%94)
