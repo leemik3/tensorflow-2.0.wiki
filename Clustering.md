@@ -1,0 +1,3 @@
+- K-means clustering
+- Gaussian Mixture Model
+- 자기 조직화 지도 (SOM: Self-Organizing Map)
