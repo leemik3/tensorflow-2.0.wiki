@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki">Home</a></h1>
     <ul>
-    <li><a href=https://github.com/leemik3/tensorflow-2.0/wiki/머신러닝-및-딥러닝의-학습-알고리즘">머신러닝, 딥러닝 학습 알고리즘</a></li>
-    <li><a href=https://github.com/leemik3/tensorflow-2.0/wiki/자료-유형">자료 유형</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/머신러닝-및-딥러닝의-학습-알고리즘">머신러닝, 딥러닝 학습 알고리즘</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/자료-유형">자료 유형</a></li>
 
 
 <h1> CNN </h1>
