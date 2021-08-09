@@ -1,4 +1,4 @@
-- 데이터를 사용
+- [데이터를 사용](https://github.com/leemik3/tensorflow-2.0/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B4%EC%9A%A9-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [알고리즘을 이용](https://github.com/leemik3/tensorflow-2.0/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [알고리즘 튜닝을 위한 성능 최적화](https://github.com/leemik3/tensorflow-2.0/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%ED%8A%9C%EB%8B%9D%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [앙상블을 이용](https://github.com/leemik3/tensorflow-2.0/wiki/%EC%95%99%EC%83%81%EB%B8%94%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
