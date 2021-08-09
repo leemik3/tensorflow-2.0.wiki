@@ -12,4 +12,4 @@
 
 <h1> CNN </h1>
     <ul>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Loss-Function-(%EC%86%90%EC%8B%A4-%ED%95%A8%EC%88%98)">CNN</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-Conv1D,-Conv2D,-Conv3D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%98%95%ED%83%9C-%EC%A0%95%EB%A6%AC">(~ing) Conv1D, Conv2D, Conv3D 데이터 형태 정리</a></li>
