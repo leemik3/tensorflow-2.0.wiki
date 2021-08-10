@@ -6,7 +6,7 @@
 ### 시그모이드 함수 (sigmoid)
 - 선형 함수의 결과를 0~1 사이의 비선형 형태로 변형
 - 주로 로지스틱 회귀와 같은 (이진) 분류 문제를 확률적으로 표현하는데 사용
-- Saturation 문제
+- [Saturation 문제](https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)Saturation-Problem)
 - 기울기 소멸 문제 (vanishing gradient problem)
 
 ### 하이퍼볼릭 탄젠트 함수 (tanh)
