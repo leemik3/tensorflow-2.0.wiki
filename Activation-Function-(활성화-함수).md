@@ -1,3 +1,5 @@
+![img](https://media.vlpt.us/images/hojp7874/post/c5df2d33-8ab2-483f-a24c-5c541eada090/image.png)
+
 ### linear
 - 입력 뉴런과 가중치로 계산된 결괏값이 그대로 출력
 
@@ -5,7 +7,6 @@
 - 선형 함수의 결과를 0~1 사이의 비선형 형태로 변형
 - 주로 로지스틱 회귀와 같은 (이진) 분류 문제를 확률적으로 표현하는데 사용
 - 기울기 소멸 문제 (vanishing gradient problem)
-
 
 ### 하이퍼볼릭 탄젠트 함수 (tanh)
 - -1~1 사이의 비선형 형태로 전황
