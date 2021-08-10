@@ -26,7 +26,7 @@ mini batch의 데이터 수, 가중치 1회 갱신 기준
 - 수렴에 shooting 발생
 - 기울기가 매우 크게 바뀜
 
-### **미니배치 확률적 경사 하강법** (MSGD : Mini-Batch Stochastic Gradient Descent)
+### **미니배치 확률적 경사 하강법 (MSGD : Mini-Batch Stochastic Gradient Descent)
 - 전체 데이터를 batch size개씩 나눠 배치로 학습
 - 배치 크기는 사용자 지정
 - 배치 크기가 클수록 성능이 좋지만, 메모리 문제가 발생할 수 있음
