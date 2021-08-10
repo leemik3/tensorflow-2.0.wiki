@@ -4,6 +4,7 @@
     - 네트워크의 각 층마다 활성화 함수가 적용되면서 입력 값들의 분포가 계속 바뀌는 현상
     - 논문 曰) change in the distribution of network activations due to the change in network parameters during training (훈련하는 동안 네트워크의 파라미터가 바뀌면서, network activations의 분포가 바뀌는 현상)
     - -> 해결하면 training이 빨라짐
+- 너무 높은 learning rate - gradients explode나 vanish됨
 
 ### 해결 방법
 - 손실 함수로 ReLU 사용
