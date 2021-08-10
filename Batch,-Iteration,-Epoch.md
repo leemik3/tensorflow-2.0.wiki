@@ -9,6 +9,7 @@ mini batch의 데이터 수, 가중치 1회 갱신 기준
 
 - batch size * iteration = 전체 데이터 수   
 
+---
 
 ### 배치 경사 하강법 (BGD : Batch Gradient Descent)
 전체 학습 데이터를 하나의 배치로 묶어 학습시키는 경사 하강법
