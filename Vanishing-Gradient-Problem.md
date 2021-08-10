@@ -10,7 +10,7 @@
 - Batch Normalization
 - gradient clipping
 
-+) [Batch Normalization 논문](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf)
+#### 참고 (Reference : [Batch Normalization 논문](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf))
 - 기존의 Saturation problem으로 인한 vanishing gradient problem은 ReLU를 사용하거나, 초깃값 튜닝, 작은 학습률 사용으로 다뤄졌었음. 그러다가 Batch Normalization 등장
 - 사실상 Internal covariance shift을 타겟으로 제안된 해결 방법은 **Batch Normalization**
 
