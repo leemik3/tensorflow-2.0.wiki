@@ -1,9 +1,11 @@
 오차 정보를 역전파시키는 과정에서 기울기가 급격히 0에 가까워져 학습이 안 되는 현상  
-- 원인
+### 원인
     - 내부 공변량 변화 (internal covariance shift) : 네트워크의 각 층마다 활성화 함수가 적용되면서 입력 값들의 분포가 계속  바뀌는 현상
-- 해결 방법
+### 해결 방법
     - 손실 함수로 ReLU 사용
     - 초깃값 튜닝
     - 학습률 조정
     - 배치 정규화
     - gradient clipping
+
+### +) [Batch Normalization 논문](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf) 기존의 Saturation problem으로 인한 vanishing gradient problem은 ReLU를 사용하거나, 초깃값 튜닝, 작은 학습률 사용으로 다뤄졌었음. 그러다가 Batch Normalization 등장
