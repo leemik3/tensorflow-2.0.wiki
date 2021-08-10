@@ -18,3 +18,6 @@
 - 원래는 학습률을 낮춰서 조정해야하는데, 배치 정규화 과정을 거치면 파라미터 크기나 초깃값 설정에 따른 기울기 의존성이 적어지기 때문에 높은 학습률을 쓸 수 있음
 
 
+#### 참고 wiki : [Batch Normalization](https://github.com/leemik3/tensorflow-2.0/wiki/Batch-Normalization)
+
+
