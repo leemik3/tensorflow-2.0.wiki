@@ -1,4 +1,6 @@
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki">Home</a></h1>
+
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/%EC%A0%84%EC%B2%B4-%EB%82%B4%EC%9A%A9">전체 content</a></li>
     <ul>
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/ML-DL-학습-알고리즘-분류">ML/DL 학습 알고리즘 분류</a></li>
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Machine-Learning-회귀-모델의-평가-지표">머신러닝 회귀 모델의 평가 지표</a></li>
