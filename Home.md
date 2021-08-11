@@ -1,6 +1,8 @@
 # Deep Learning
 
-이론 위주 정리, tensorflow 2.0 기준
+- 이론 위주 정리
+- tensorflow 2.0 기준
+- 필요한 정보 Search 하는 시간 절약 용도
 
 
 <h1>Index</h1>
