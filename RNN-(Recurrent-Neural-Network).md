@@ -5,3 +5,5 @@
 - 활용 분야 
     - 자연어 처리 : 음성 인식, 단어 의미 판단 및 대화 등 처리
     - 시계열 데이터 처리
+
+- 이론적으로는 long sequence data도 처리할 수 있지만, 실제로는 vanishing/exploding gradient problem으로 인해 몇 개의 step만 볼 수 있음 -> 해결책 : LSTM, GRU
