@@ -4,7 +4,7 @@
     N : layer의 kernel 수
     n : 이웃의 수
 
-서로 다른 커널, 같은 위치에 있는 뉴런과의 연산
+서로 다른 커널, 같은 위치에 있는 뉴런과의 연산   
 n 수로 얼마나 다양한 커널 (=> 커널의 뉴런)을 연산에 사용할 것인지 결정
 
 ![](https://paperswithcode.com/media/methods/Screen_Shot_2020-06-22_at_3.35.19_PM.png)
