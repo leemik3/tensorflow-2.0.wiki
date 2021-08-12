@@ -6,6 +6,7 @@
 ### 시그모이드 함수 (sigmoid)
 - 선형 함수의 결과를 0~1 사이의 비선형 형태로 변형
 - 주로 로지스틱 회귀와 같은 (이진) 분류 문제를 확률적으로 표현하는데 사용
+- Saturating Nonlinearity
 - [Saturation 문제](https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)Saturation-Problem)
 - 기울기 소멸 문제 (vanishing gradient problem)
 
@@ -14,13 +15,15 @@
 - 시그모이드애서 결괏값의 평균이 양수로 편향된 문제를 해결 
 - 시그모이드의 최적화 과정이 느려지는 문제 개선
 - 기울기 소멸 문제 
+- Saturating Nonlinearity
 
 
-### 렐루 함수 (ReLU)
+### ReLU
 - 경사 하강법에 영향을 주지 않아 학습 속도가 빠르다.
 - 기울기 소멸 문제가 발생하지 않는다
 - 은닉층에서 주로 사용
 - 음수 값을 입력받으면 항상 0을 출력하기 떄문에 학습 능력이 감소한다.
+- Non-Saturating Nonlinearity
 
 
 ### 리키 렐루 함수 (Leaky ReLU)
