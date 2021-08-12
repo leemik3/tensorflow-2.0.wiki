@@ -26,9 +26,9 @@
 - Non-Saturating Nonlinearity
 
 
-### 리키 렐루 함수 (Leaky ReLU)
+### Leaky ReLU
 - 렐루 함수의 문제를 해결
 
 
-### 소프트맥스 함수
+### Softmax 함수
 - 보통 출력 노드의 활성화 함수로 많이 사용한다.
