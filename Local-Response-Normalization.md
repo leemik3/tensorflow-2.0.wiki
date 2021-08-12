@@ -11,5 +11,5 @@ n 수로 얼마나 다양한 커널 (=> 커널의 뉴런)을 연산에 사용할
 왼쪽 그림에 더 맞는 것으로 보임
 
 #### Reference
-[AlexNet 논문](https://proceedings.neurips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)
+[AlexNet 논문](https://proceedings.neurips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)  
 [Youtube : Local Response Normalization for Deep Learning Explained](https://www.youtube.com/watch?v=dyoUVtitLHo)
