@@ -6,7 +6,7 @@ input layer에서 output layer로 나가는 layer간의 관계를 통계적(stat
 단점 : DNN 구조에서 노드나 layer이 증가하게 되면 optimization 측면에서 NP hard 문제로 귀결된다. 
 
 **Sparse connection**  
-장점 : CNN 구조에서 노드나 layer이 증가할 때 polynomial 문제로 귀결시킬 수 있다 (대충 해결할 수 있다는 뜻인듯) 
+장점 : CNN 구조에서 노드나 layer이 증가할 때 polynomial 문제로 귀결시킬 수 있다 (대충 해결할 수 있다는 뜻인듯)  
 단점 : Dense connection에 비해 까다롭다.   
 
 ### Reference
