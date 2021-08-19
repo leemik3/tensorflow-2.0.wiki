@@ -1,0 +1,1 @@
+[참고](https://medium.com/@dibyadas/visualizing-different-normalization-techniques-84ea5cc8c378)
