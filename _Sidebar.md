@@ -11,6 +11,7 @@
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/딥러닝의-문제점과-해결-방안">딥러닝의 문제점과 해결 방안</a></li>
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Deep-Learning-Algorithm">Deep Learning Algoritms</a></li>
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Batch,-Iteration,-Epoch">Batch, Iteration, Epoch</a></li>
+    </ul>
 
 <h1> CNN </h1>
     <ul>
@@ -18,7 +19,7 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-height,-width,-channel,-length,-depth-%EA%B4%80%EA%B3%84-%EC%A0%95%EB%A6%AC">(~ing) height, width, channel, length, depth 관계 정리</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Vanishing-Gradient-Problem">Vanishing Gradient Problem</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/%EA%B0%80%EC%A4%91%EC%B9%98-%EC%B4%88%EA%B8%B0%ED%99%94-%EB%B0%A9%EB%B2%95">가중치 초기화 방법</a></li>
-    <ul>
+    </ul>
 
 <h1> 시계열 분석 </h1>
     <ul>
@@ -32,7 +33,6 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/LSTM">LSTM</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/GRU">GRU</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/%EC%96%91%EB%B0%A9%ED%96%A5-RNN-(Bidirectional-RNN)">양방향 RNN (Bidirectional RNN)</a></li>
+    </ul>
 
-
-
-    <ul>
+<h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Optimization">Optimization</a></h1>
