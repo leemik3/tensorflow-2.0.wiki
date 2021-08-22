@@ -1,4 +1,4 @@
-# iid(Independent Identically Distributed) : 독립 항등 분포
+## iid(Independent Identically Distributed) : 독립 항등 분포
 
 - 동일한 확률분포 (Identically Distributed)
 - 독립 (Independent)
