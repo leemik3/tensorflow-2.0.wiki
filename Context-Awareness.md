@@ -10,5 +10,5 @@
 
 
 #### Reference
-[디지털 타임스](http://www.dt.co.kr/contents.html?article_no=2018032002102269607001)
-https://whatis.techtarget.com/definition/context-awareness
+- [디지털 타임스](http://www.dt.co.kr/contents.html?article_no=2018032002102269607001)
+- https://whatis.techtarget.com/definition/context-awareness
