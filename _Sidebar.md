@@ -13,7 +13,7 @@
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Batch,-Iteration,-Epoch">Batch, Iteration, Epoch</a></li>
     </ul>
 
-<h1> CNN </h1>
+<h1> <a href="https://github.com/leemik3/tensorflow-2.0/wiki/CNN">CNN</a></h1>
     <ul>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-Conv1D,-Conv2D,-Conv3D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%98%95%ED%83%9C-%EC%A0%95%EB%A6%AC">(~ing) Conv1D, Conv2D, Conv3D 데이터 형태 정리</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-height,-width,-channel,-length,-depth-%EA%B4%80%EA%B3%84-%EC%A0%95%EB%A6%AC">(~ing) height, width, channel, length, depth 관계 정리</a></li>
