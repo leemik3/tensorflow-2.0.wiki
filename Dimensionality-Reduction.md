@@ -17,5 +17,5 @@
 
 ---
 #### Reference
-[tistory](https://deepinsight.tistory.com/124?category=842339)
+[tistory](https://deepinsight.tistory.com/124?category=842339)  
 [Youtube : naver d2, "오토인코더의 모든 것 1/3"](https://www.youtube.com/watch?v=o_peo6U7IRM)
