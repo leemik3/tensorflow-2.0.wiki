@@ -1,3 +1,5 @@
+# Activation Function (활성화 함수)
+
 ![img](https://media.vlpt.us/images/hojp7874/post/c5df2d33-8ab2-483f-a24c-5c541eada090/image.png)
 
 ### linear
