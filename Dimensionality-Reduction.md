@@ -4,6 +4,11 @@
 
 
 ## Non-Linear
+> Nonlinear Dimensionality Reduction  
+= Representaion learning  
+= Efficient coding learning  
+= Feature Extraction  
+= Manifold Learning  
 - Autoencoders (AE)
 - t-SNE (t-distributed stochastic neighbor embedding)
 - Isomap
