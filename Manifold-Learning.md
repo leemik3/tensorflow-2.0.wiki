@@ -12,3 +12,8 @@
 > 데이터의 차원이 증가할 수록 해당 공간의 크기(부피)가 기하급수적으로 증가하고, 데이터의 밀도는 급속도로 희박해짐. 따라서 **차원이 증가할수록 데이터 분포 분석 또는 모델 추정에 필요한 샘플 데이터의 개수가 기하급수적으로 증가함**
 
 #### 4. Discovering Most Important Features
+
+
+---
+### Reference
+[tistory : Chap2. Manifold Learning이란 무엇인가](https://deepinsight.tistory.com/124?category=842339)
