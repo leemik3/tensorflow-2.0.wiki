@@ -1,4 +1,4 @@
-grain : 곡식을 낱알로 분리하는 작업
+grain : 곡식을 낱알로 분리하는 작업  
 coarse : 결이 거친, 조잡한
 
 ## Coarse-grained classification
