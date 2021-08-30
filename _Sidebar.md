@@ -35,13 +35,13 @@
     <ul>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)Saturation-Problem">(~ing)Saturation Problem</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-Invariance">(~ing) Invariance</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-Conv1D,-Conv2D,-Conv3D-데이터-형태-정리">(~ing) Conv1D, Conv2D, Conv3D 데이터 형태 정리</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-height,-width,-channel,-length,-depth-관계-정리">(~ing) height, width, channel, length, depth 관계 정리</a></li>
     </ul>
 
 <h1> <a href="https://github.com/leemik3/tensorflow-2.0/wiki/CNN">CNN</a></h1>
     <ul>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/CNN-Algorithms">CNN Algorithms</a></li>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-Conv1D,-Conv2D,-Conv3D-데이터-형태-정리">(~ing) Conv1D, Conv2D, Conv3D 데이터 형태 정리</a></li>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-height,-width,-channel,-length,-depth-관계-정리">(~ing) height, width, channel, length, depth 관계 정리</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Vanishing-Gradient-Problem">Vanishing Gradient Problem</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/가중치-초기화-방법">가중치 초기화 방법</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Weight-Sharing">Weight Sharing</a></li>
