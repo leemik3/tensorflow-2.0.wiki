@@ -1,3 +1,5 @@
+# Loss Function (손실 함수)
+
 두 가지 관점
 - Back propagation이 잘 작동하는지의 관점 : Cross Entropy가 더 좋음
 - Maximum Likelihood 관점 : continuous 한 output이면 MSE, discrete한 output이면 CSE
