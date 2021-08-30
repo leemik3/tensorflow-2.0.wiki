@@ -59,9 +59,8 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/LSTM">LSTM</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/GRU">GRU</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Bidirectional-RNN">Bidirectional RNN</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Attention-Mechanism">Attention Mechanism</a></li>
     </ul>
-
-<h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Attention-Mechanism">Attention Mechanism</a></h1>
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Optimization">Optimization</a></h1>
 
