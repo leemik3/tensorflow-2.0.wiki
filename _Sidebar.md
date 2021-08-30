@@ -11,6 +11,9 @@
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/딥러닝의-문제점과-해결-방안">딥러닝의 문제점과 해결 방안</a></li>
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Deep-Learning-Algorithm">Deep Learning Algoritms</a></li>
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Batch,-Iteration,-Epoch">Batch, Iteration, Epoch</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/CPU%EC%99%80-GPU">CPU, GPU</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/정규화,-규제화,-표준화">정규화, 규제화, 표준화</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Unit,-input_shape-%EC%A0%95%EB%A6%AC">Unit, input_shape 정리</a></li>
     </ul>
 
 <h1> <a href="https://github.com/leemik3/tensorflow-2.0/wiki/CNN">CNN</a></h1>
@@ -29,10 +32,20 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN%EC%9D%98-%EC%9C%A0%ED%98%95">RNN의 유형</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN%EC%9D%98-%EC%9C%A0%ED%98%95">RNN의 유형</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN-%EA%B3%84%EC%B8%B5%EA%B3%BC-%EC%85%80">RNN 계층과 셀</a></li>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN%EC%9D%98-%EC%97%AD%EC%A0%84%ED%8C%8C-:-BPTT">RNN의 역전파 : BPTT</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN의-역전파-:-BPTT">RNN의 역전파 : BPTT</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/LSTM">LSTM</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/GRU">GRU</a></li>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/%EC%96%91%EB%B0%A9%ED%96%A5-RNN-(Bidirectional-RNN)">양방향 RNN (Bidirectional RNN)</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/양방향-RNN-(Bidirectional-RNN)">양방향 RNN (Bidirectional RNN)</a></li>
     </ul>
 
+<h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Attention-Mechanism">Attention Mechanism</a></h1>
+
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Optimization">Optimization</a></h1>
+
+<h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Clustering">Clustering</a></h1>
+
+<h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Generative-Model">Generative Model</a></h1>
+    <ul>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/AutoencoderC">Autoencoder</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Variational-Autoencoder">Variational Autoencoder</a></li>
+    </ul>
