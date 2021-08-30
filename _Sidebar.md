@@ -35,7 +35,7 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN의-역전파-:-BPTT">RNN의 역전파 : BPTT</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/LSTM">LSTM</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/GRU">GRU</a></li>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/양방향-RNN-(Bidirectional-RNN)">양방향 RNN (Bidirectional RNN)</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Bidirectional-RNN">Bidirectional RNN</a></li>
     </ul>
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Attention-Mechanism">Attention Mechanism</a></h1>
