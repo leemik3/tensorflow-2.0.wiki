@@ -9,5 +9,5 @@
 ## ARMA 모델 (AutoRegressive Moving Average, 자동 회귀 이동 평균)
 - 윈도우 크기만큼 슬라이딩(moving)   
 
--## ARIMA 모델 (AutorRegressive Integrated Moving Average, 자동 회귀 누적 이동 평균)
+## ARIMA 모델 (AutorRegressive Integrated Moving Average, 자동 회귀 누적 이동 평균)
 - ARMA와 달리 과거 데이터의 선형 관계뿐만 아니라 추세(cointegration)까지 고려함
