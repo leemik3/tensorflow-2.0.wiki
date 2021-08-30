@@ -17,10 +17,29 @@
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Sparse-Connection">Sparse Connection</a></li>
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Sparse-Coding">Sparse Coding</a></li>
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Sliding-Window">Sliding Window</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/FLOPS">FLOPS</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Grid-Search">Grid Search</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/High-Level-Features">High Level Features</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Local-Receptive-Field">Local Receptive Field</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Multi-Layer-Perceptron-(MLP)">Multi Layer Perceptron (MLP)</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Multiheaded-architecture">Multiheaded architecture</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Anomaly-Detection">Anomaly Detection</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Coarse-grained,-Fine-grained">Coarse grained, Fine grained</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Context-Awareness">Context Awareness</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Dataset-Shift">Dataset Shift</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Dimensionality-Reduction">Dimensionality Reduction</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Ensemble">Ensemble</a></li>
+    </ul>
+
+<h1>~ing</h1>
+    <ul>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)Saturation-Problem">(~ing)Saturation Problem</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-Invariance">(~ing) Invariance</a></li>
     </ul>
 
 <h1> <a href="https://github.com/leemik3/tensorflow-2.0/wiki/CNN">CNN</a></h1>
     <ul>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/CNN-Algorithms">CNN Algorithms</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-Conv1D,-Conv2D,-Conv3D-데이터-형태-정리">(~ing) Conv1D, Conv2D, Conv3D 데이터 형태 정리</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-height,-width,-channel,-length,-depth-관계-정리">(~ing) height, width, channel, length, depth 관계 정리</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Vanishing-Gradient-Problem">Vanishing Gradient Problem</a></li>
@@ -36,6 +55,7 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN의-유형">RNN의 유형</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN-계층과-셀">RNN 계층과 셀</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN의-역전파-:-BPTT">RNN의 역전파 : BPTT</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Long-Term-Dependency">Long Term Dependency</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/LSTM">LSTM</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/GRU">GRU</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Bidirectional-RNN">Bidirectional RNN</a></li>
@@ -45,12 +65,28 @@
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Optimization">Optimization</a></h1>
 
+<h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Manifold-Learning">Manifold Learning</a></h1>
+
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Transfer-Learning">Transfer Learning</a></h1>
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Clustering">Clustering</a></h1>
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Generative-Model">Generative Model</a></h1>
     <ul>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/AutoencoderC">Autoencoder</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Autoencoder">Autoencoder</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Variational-Autoencoder">Variational Autoencoder</a></li>
+    </ul>
+
+<h1>Normalization</h1>
+    <ul>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Batch-Normalization">Batch Normalization</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Local-Contrast-Normalization">Local Contrast Normalization</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Local-Response-Normalization">Local Response Normalization</a></li>
+    </ul>
+
+<h1>Statistic</h1>
+    <ul>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/iid">iid</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Prior-&-Posterior-Distribution">Prior & Posterior Distribution</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Bayes'-Theorem">Bayes' Theorem</a></li>
     </ul>
