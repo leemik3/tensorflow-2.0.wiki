@@ -1,6 +1,62 @@
-- [데이터를 사용](https://github.com/leemik3/tensorflow-2.0/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B4%EC%9A%A9-%EC%B5%9C%EC%A0%81%ED%99%94)
-- [알고리즘을 이용](https://github.com/leemik3/tensorflow-2.0/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
-- [알고리즘 튜닝을 위한 성능 최적화](https://github.com/leemik3/tensorflow-2.0/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%ED%8A%9C%EB%8B%9D%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
-- [앙상블을 이용](https://github.com/leemik3/tensorflow-2.0/wiki/%EC%95%99%EC%83%81%EB%B8%94%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
-- [하드웨어(GPU)를 이용](https://github.com/leemik3/tensorflow-2.0/wiki/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4(GPU)%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
-- [하이퍼파라미터를 이용](https://github.com/leemik3/tensorflow-2.0/wiki/%ED%95%98%EC%9D%B4%ED%8D%BC%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%B5%9C%EC%A0%81%ED%99%94)
+## 데이터 이용 최적화
+1. 최대한 많은 데이터 수집
+2. 데이터 생성  
+: EX) ImageDataGenerator
+3. 데이터 범위(scale) 조정하기  
+시그모이드 : 0 ~ 1  
+tanh : -1 ~ 1  
+정규화, 규제화, 표준화
+
+## 알고리즘을 이용한 성능 최적화
+서로 다른 알고리즘들은 선택하여 훈련시켜 보고 성능이 가장 좋은 모델을 선택하기
+
+## 알고리즘 튜닝을 위한 성능 최적화
+
+가장 많은 시간이 소요되는 부분
+- 진단   
+    - overfitting (훈련 성능 >> 검증 성능) -> 규제화  
+    - underfitting (훈련 성능, 검증 성능 ↓) -> 네트워크 구조 변경, 에포크 수 조정  
+    - 훈련 성능이 검증을 넘어서는 변곡점에서 조기 종료 고려
+- 가중치 
+    - 초깃값 : 작은 난수
+    - 초깃값 : 오토인코더 같은 비지도 학습을 이용하여 사전 훈련(가중치 정보를 얻기 위함)을 진행한 후 지도 학습을 진행하는 것도 방법
+- 학습률
+    - 모델의 네트워크 구성에 따라 다르기 때문에 매우 크거나 작은 임의의 난수를 선택하고 조금씩 변경해야 함.
+    - 네트워크 계층 ↑ 학습률 ↑, 네트워크 계층 ↓ 학습률 ↓
+    - 학습률이 너무 높을 경우 : gradients explode or vanish, poor local minima에 빠질 수 있음
+- 활성화 함수
+    - **활성화 함수**를 변경할 땐 **손실 함수**와 함께 변경해야 하는 경우가 많으므로 신중해야 함
+    - 일반적) 활성화 함수 : 시그모이드, tanh / 출력층에서는 softmax나 sigmoid 많이 사용함
+- 배치와 에포크
+    - 최근 트렌드 : 큰 에포크와 작은 배치
+    - 다양한 테스트 진행해보기
+- 옵티마이저 및 손실 함수
+    - 일반적) 옵티마이저 : 확률적 경사 하강법
+    - Adam, RMSProp
+    - 다양한 테스트 진행해보기
+- 네트워크 구성 (네트워크 토폴로지 / topology)
+    - 너비와 깊이 조절
+
+## 앙상블을 이용한 성능 최적화
+간단히 모델을 두 개 이상 섞어서 사용하기
+
+
+## 하드웨어(GPU)를 이용한 성능 최적화
+Windows 환경 : GPU용 텐서플로를 설치하려면 **CUDA**와 **cuDNN** 설치
+- CUDA (Computed Unified Device Architecture) : NVIDIA에서 개발한 GPU 개발 툴
+- GPU 설치 확인 : ```nvidia -smi```
+
+
+## 하이퍼파라미터를 이용한 최적화
+
+- **배치 정규화**
+    - 매 단계마다 활성화 함수를 거치면서 데이터셋 분포가 일정해지기 때문에 속도를 향상시킬 수 있다.
+    - 단점
+        - 배치 크기가 작을 때는 정규화 값이 기존 값과 다른 방향으로 훈련될 수 있다. 분산이 0이면 정규화 자체가 안 됨
+        - RNN은 네트워크 계층 별로 미니 정규화를 적용해야 해서 모델이 더 복잡해지고 비효율적일 수 있다.
+    
+- **드롭아웃 (Dropout)**
+    - 훈련 시간이 길어지지만, 모델 성능 향상에 자주 쓰는 방법
+
+- **조기종료 (Early Stopping)**
+    - 검증에 대한 손실이 증가하는 시점에서 훈련 멈추도록 조정
