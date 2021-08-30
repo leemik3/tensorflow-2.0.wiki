@@ -15,3 +15,51 @@
 #### 오토인코더에서 많이 사용되는 손실함수
 1. 평균 제곱 오차 : 입력 값이 (0,1) 범위에 있지 않은 경우
 2. binary cross entropy : 입력 값이 (0,1) 범위에 있는 경우
+
+---
+
+# Lecture : AutoEncoder and Variational AutoEncoder - 딥러닝 홀로서기
+- 오토인코더 개념이 어려워서 들음
+- link : https://www.youtube.com/watch?v=54hyK1J4wTc
+
+**기존 supervised learning** : loss function을 줄여나가는 방향으로 학습!  
+그런데 label이 없는 데이터는 loss function이 없는데? --> AutoEncoder 등장
+
+**AutoEncoder** : input data와 reconstructed input data와의 차이를 loss function으로!    
+따라서 loss function을 줄인다 = input data와 reconstructed input data와의 차이를 줄인다 = z 벡터에 중요한 feature만 남기는 방향으로 학습
+
+P<data>(x) -> z 벡터 -> <model>(x)
+
+Q. 어떤 확률 분포? A. reconstructed image 기준으로 이 이미지의 이 픽셀 value가 몇일 확률 (3 channel 이면 channel 별로 다 예측이겠지?)
+
+### Generative Models의 분류
+1. Explicit density estimation : p<model>(x)가 어떻게 생겼는지 정확히 정의할 수 있음
+   1. Tractable density : density를 계산할 수 있음  ex) PixelRNN/CNN
+   2. Approximate density : density를 가정하고 근사하는.. (뭐 이런) ex) Variational AutoEncoder, 
+2. Implicit density estimation : p<model>(x)가 어떻게 생겼는지는 모르겠지만 sampling은 할 수 있음
+[그림첨부]
+
+---
+
+# Lecture Note : 오토인코더의 모든 것 - naver d2
+- 오토인코더 개념이 어려워서 들음
+- link : https://www.youtube.com/watch?v=o_peo6U7IRM
+
+## Autoencoder
+input과 output이 동일한 값을 가지도록 하는 네트워크면 Autoencoder라고 부름
+
+### Autoencoder의 Keywords
+1. Unsupervised learning
+2. Nonlinear dimensionality reduction  
+    = Representation Learning  
+    = Efficient coding learning  
+    = Feature Extraction  
+    = Manifold Learning  
+3. Generative model learning
+4. ML density estimation (Maximum Likelihood estimation)
+> 오토인코더 학습 시 : 학습방법은 **Unsupervised learning**을 따르며, loss는 negative ML로 해석된다. (**ML density estimation**)  
+> 학습된 오토인코더에서 : 인코더는 차원 축소 역할을 수행하며 (**Manifold Learning**), 디코더는 생성 모델 역할을 수행한다. (**Generative model learning**)
+
+
+## [CH1. Revisit Deep Neural Networks]
+Deep Neural Network를 학습시키는 거랑 Maximum Likelihood랑 같다
