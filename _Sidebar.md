@@ -29,9 +29,8 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/%EC%8B%9C%EA%B3%84%EC%97%B4-%ED%98%95%ED%83%9C">시계열 형태</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/AR,-MA,-ARMA,-ARIMA">AR, MA, ARMA, ARIMA</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN">RNN</a></li>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN%EC%9D%98-%EC%9C%A0%ED%98%95">RNN의 유형</a></li>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN%EC%9D%98-%EC%9C%A0%ED%98%95">RNN의 유형</a></li>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN-%EA%B3%84%EC%B8%B5%EA%B3%BC-%EC%85%80">RNN 계층과 셀</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN의-유형">RNN의 유형</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN-계층과-셀">RNN 계층과 셀</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN의-역전파-:-BPTT">RNN의 역전파 : BPTT</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/LSTM">LSTM</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/GRU">GRU</a></li>
