@@ -41,6 +41,8 @@
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Optimization">Optimization</a></h1>
 
+<h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Transfer-Learning">Transfer Learning></a></h1>
+
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Clustering">Clustering</a></h1>
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Generative-Model">Generative Model</a></h1>
