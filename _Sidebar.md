@@ -47,7 +47,7 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Weight-Sharing">Weight Sharing</a></li>
     </ul>
 
-<h1> <a href="https://github.com/leemik3/tensorflow-2.0/wiki/Time-Series-Analysis">Time Series Analaysis</a></h1>
+<h1> <a href="https://github.com/leemik3/tensorflow-2.0/wiki/Time-Series-Analysis">Time Series Analysis</a></h1>
     <ul>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/%EC%8B%9C%EA%B3%84%EC%97%B4-%ED%98%95%ED%83%9C">시계열 형태</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/AR,-MA,-ARMA,-ARIMA">AR, MA, ARMA, ARIMA</a></li>
