@@ -24,7 +24,7 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/%EA%B0%80%EC%A4%91%EC%B9%98-%EC%B4%88%EA%B8%B0%ED%99%94-%EB%B0%A9%EB%B2%95">가중치 초기화 방법</a></li>
     </ul>
 
-<h1> 시계열 분석 </h1>
+<h1> <a href="https://github.com/leemik3/tensorflow-2.0/wiki/Time-Series-Analysis">시계열 분석</a></h1>
     <ul>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/%EC%8B%9C%EA%B3%84%EC%97%B4-%ED%98%95%ED%83%9C">시계열 형태</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/AR,-MA,-ARMA,-ARIMA">AR, MA, ARMA, ARIMA</a></li>
