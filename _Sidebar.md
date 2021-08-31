@@ -29,6 +29,7 @@
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Dataset-Shift">Dataset Shift</a></li>
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Dimensionality-Reduction">Dimensionality Reduction</a></li>
     <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Ensemble">Ensemble</a></li>
+    <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Joint-Training,-Alternate-Training">Joint Training, Alternate Training</a></li>
     </ul>
 
 <h1>~ing</h1>
