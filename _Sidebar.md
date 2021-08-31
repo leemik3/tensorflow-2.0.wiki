@@ -62,6 +62,12 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Attention-Mechanism">Attention Mechanism</a></li>
     </ul>
 
+<h1>NLP</h1>
+    <ul>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Statistical-Machine-Translation">Statistical Machine Translation</a></li>
+    </ul>
+
+
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Optimization">Optimization</a></h1>
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Manifold-Learning">Manifold Learning</a></h1>
