@@ -88,4 +88,5 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/iid">iid</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Prior-&-Posterior-Distribution">Prior & Posterior Distribution</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Bayes'-Theorem">Bayes' Theorem</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Log-Linear-Model">Bayes' Theorem</a></li>
     </ul>
