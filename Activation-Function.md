@@ -50,3 +50,8 @@
 ### Nonlinear
 1. 입력과 관련있는 미분값을 얻어서 역전파가 가능함
 2. 심층 신경망을 통해 더 많은 핵심 정보를 얻을 수 있음
+
+
+---
+### Reference
+https://subinium.github.io/introduction-to-activation/
