@@ -44,6 +44,8 @@ h에 행렬 연산(파란 네모 부분)을 한 뒤에 현재 input과 element-w
 - many to one : 원하는 부분에 그냥 model 하나를 더 붙인다.
 - many to many : 마찬가지로 model(노란 네모 부분)을 붙임, **parameter가 share**되기 때문에 노란 model들의 파라미터가 모두 같음
 
+> Q) 그림이 한 epoch인가요?  
+> A) 아니오. 해당 그림은 하나의 시퀀스에 대한 그림. Batch size가 100개라면 해당 그림이 100개 있고 병렬적으로 수행한다고 생각하면 됨.
 
 
 
