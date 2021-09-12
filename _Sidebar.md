@@ -70,6 +70,14 @@
     </ul>
 
 
+<h1>Computer Vision</h1>
+    <ul>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Image-Interpolation">Image Interpolation</a></li>
+    </ul>
+
+
+
+
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Optimization">Optimization</a></h1>
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Manifold-Learning">Manifold Learning</a></h1>
