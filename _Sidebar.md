@@ -74,6 +74,9 @@
     <ul>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Image-Interpolation">Image Interpolation</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/2D-Image-Filtering">2D Image Filtering</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Gaussian-Noise-Removal">Gaussian Noise Removal</a></li>
+
+
     </ul>
 
 
