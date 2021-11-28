@@ -5,4 +5,4 @@
 
 
 ---
-[(Reference)|https://mac-user-guide.tistory.com/14?category=775535]
+[Reference|(https://mac-user-guide.tistory.com/14?category=775535)]
