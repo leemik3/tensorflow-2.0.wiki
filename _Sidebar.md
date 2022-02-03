@@ -48,8 +48,6 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/가중치-초기화-방법">가중치 초기화 방법</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Weight-Sharing">Weight Sharing</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Depthwise-Saparable-Convolution">Depthwise Saparable Convolution</a></li>
-
-
     </ul>
 
 <h1> <a href="https://github.com/leemik3/tensorflow-2.0/wiki/Time-Series-Analysis">Time Series Analysis</a></h1>
