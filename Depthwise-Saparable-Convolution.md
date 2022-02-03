@@ -21,3 +21,4 @@
 1. https://paperswithcode.com/method/depthwise-convolution
 2. https://coding-yoon.tistory.com/122
 3. https://hichoe95.tistory.com/48
+4. [논문 리뷰] Huang, H., Tang, B., Luo, J., Pu, H., & Zhang, K. (2021). Residual Gated Dynamic Sparse Network for Gearbox Fault Diagnosis Using Multi-Sensor Data. IEEE Transactions on Industrial Informatics.
