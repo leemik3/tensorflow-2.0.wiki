@@ -103,7 +103,8 @@
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Distributed-Learning">Distributed Learning</a></h1>
     <ul>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Autoencoder">Autoencoder</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Data-Parallelism">Data Parallelism</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Model-Parallelism">Model Parallelism</a></li>
     </ul>
 
 <h1>Normalization</h1>
