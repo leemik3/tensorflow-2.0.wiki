@@ -93,15 +93,17 @@
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Clustering">Clustering</a></h1>
 
-<h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Generative-Model">Distributed Learning</a></h1>
-    <ul>
-        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Autoencoder">Autoencoder</a></li>
-    </ul>
+
 
 <h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Generative-Model">Generative Model</a></h1>
     <ul>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Autoencoder">Autoencoder</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Variational-Autoencoder">Variational Autoencoder</a></li>
+    </ul>
+
+<h1><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Distributed-Learning">Distributed Learning</a></h1>
+    <ul>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Autoencoder">Autoencoder</a></li>
     </ul>
 
 <h1>Normalization</h1>
