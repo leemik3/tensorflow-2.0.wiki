@@ -124,8 +124,6 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Bayes'-Theorem">Bayes' Theorem</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Log-Linear-Model">Log Linear Model</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Covariance-Matrix-(Dispersion-Matrix)">Covariance Matrix</a></li>
-
-
     </ul>
 
 
