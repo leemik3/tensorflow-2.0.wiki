@@ -1,6 +1,6 @@
 data preprocessing 단계에서 사용할 수도 있고, anomaly 상황에 대한 분석을 할 수도 있고  application 하기 나름
 
-#### 공통적으로 Class-Imbalance 문제를 많이 겪음
+#### 공통적으로 [Class-Imbalance](https://github.com/leemik3/tensorflow-2.0/wiki/Class-Imbalance) 문제를 많이 겪음
 ---
 ## 종류
 
