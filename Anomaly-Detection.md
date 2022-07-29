@@ -17,7 +17,7 @@ data preprocessing 단계에서 사용할 수도 있고, anomaly 상황에 대�
 - 정상 샘플 : 복원된 데이터가 input과 비슷함
 - 비정상 샘플 : 복원된 데이터가 input과 다름
 Normal data를 잘 reconstruct하는 generative model (GAN, etc)을 학습시킴
-Reconstruct loss가 높은 데이터를 비정상 데이터로 분류
+Reconstruct loss가 높은 (임계값 기준) 데이터를 비정상 데이터로 분류
 
 #### 2. One class classification
 Normal feature들이 한 점에 모이도록 hypersphere을 학습시킴
