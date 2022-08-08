@@ -10,6 +10,8 @@
 ### Binary coding
 one hot encoding 과 유사하지만, 늘어나는 변수의 개수가 훨씬 적다.
 ### Hashing encoding
+## Mean target encoding
+high cardinality 데이터에 효과적인 방법
 
 
 ---
