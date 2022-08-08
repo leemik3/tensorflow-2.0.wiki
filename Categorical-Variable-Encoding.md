@@ -14,8 +14,8 @@ one hot encoding 과 유사하지만, 늘어나는 변수의 개수가 훨씬 �
 ### Hashing encoding
 
 ### Mean target encoding
-high cardinality 데이터에 효과적인 방법
-
+- high cardinality 데이터에 효과적인 방법
+- 각 카테고리의 값을 학습 데이터의 target 값의 평균값으로 설정한다.
 
 
 ---
