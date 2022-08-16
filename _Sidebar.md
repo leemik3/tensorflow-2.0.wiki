@@ -41,9 +41,6 @@
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/(~ing)-height,-width,-channel,-length,-depth-관계-정리">(~ing) height, width, channel, length, depth 관계 정리</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Categorical-Variable-Encoding">Categorical Variable Encoding</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Class-Imbalance">Class Imbalance</a></li>
-
-
-
     </ul>
 
 <h1> <a href="https://github.com/leemik3/tensorflow-2.0/wiki/CNN">CNN</a></h1>
@@ -58,6 +55,7 @@
 <h1> <a href="https://github.com/leemik3/tensorflow-2.0/wiki/Time-Series-Analysis">Time Series Analysis</a></h1>
     <ul>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/%EC%8B%9C%EA%B3%84%EC%97%B4-%ED%98%95%ED%83%9C">시계열 형태</a></li>
+        <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/%EA%B3%84%EC%B8%B5%EC%A0%81-%EC%8B%9C%EA%B3%84%EC%97%B4,-%EA%B7%B8%EB%A3%B9%ED%99%94-%EC%8B%9C%EA%B3%84%EC%97%B4">계층적 시계열, 그룹화 시계열</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/Sequential-Data">Sequential Data</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/AR,-MA,-ARMA,-ARIMA">AR, MA, ARMA, ARIMA</a></li>
         <li><a href="https://github.com/leemik3/tensorflow-2.0/wiki/RNN">RNN</a></li>
